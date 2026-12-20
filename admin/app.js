@@ -184,6 +184,7 @@ function diff(){
 }
 async function publish(){
   const sent=JSON.stringify(draft);
+  if(sent.length>=840000)return dialog('内容太大','请压缩图片或精简介绍再发布。',[]);
   busy=true;save();
   const issuedBy=user;
   $('#publish').textContent='发布中…';
@@ -220,6 +221,7 @@ function session(account,records={}){
   user=account;
   $('main').hidden=!user;$('#exit').hidden=!user;$('#gate').hidden=!!user;
   if(!user){
+    message('仅限已授权账号。请使用 Safari 或 Chrome 打开，登录时选择获授权的 Gmail。');
     $('#detail').textContent='';
     if($('#preview').classList.contains('full'))$('#expand').click();
     $('#fields').replaceChildren();$('#modal').close();$('#who').textContent='';draft=null;
@@ -251,10 +253,10 @@ async function boot(){
   if(!config.apiKey){message('登录服务尚未启用。');return}
   api=await connect(session,message);
   const login=$('#login');
-  login.disabled=false;message('仅限已获授权的 Google 账号。');
+  login.disabled=false;message('仅限已授权账号。请使用 Safari 或 Chrome 打开，登录时选择获授权的 Gmail。');
   login.onclick=async()=>{
     login.disabled=true;message('请在弹窗中选择 Google 账号。');
-    try{await api.login();message('仅限已获授权的 Google 账号。')}
+    try{await api.login();message('正在核对发布权限…')}
     catch(e){message(e.code==='auth/popup-blocked'?'请允许登录弹窗，或用 Safari、Chrome 打开后台。':'未完成登录，请重新选择账号。')}
     finally{login.disabled=false}
   };

@@ -4,7 +4,7 @@ const page=Object.keys(pages).find(k=>location.pathname.endsWith('/'+pages[k]))|
 const grid=document.querySelector('.service-grid');
 const lang=()=>document.documentElement.lang.startsWith('zh')?'zh':'en';
 async function load(){
-  const r=await fetch(config.databaseURL+'/site/live.json',{cache:'no-store',signal:AbortSignal.timeout(9000)});
+  const r=await fetch(config.databaseURL+'/site/live.json',{cache:'no-store',signal:AbortSignal.timeout?.(9000)});
   if(!r.ok) throw Error('Could not load the published edition');
   const live=await r.json();
   if(!live)return;
