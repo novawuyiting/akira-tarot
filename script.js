@@ -692,3 +692,6 @@ document.querySelector(".booking-form")?.addEventListener("submit", (event) => {
 });
 
 setLanguage("zh");
+
+const requestedReading = new URLSearchParams(location.search).get("session");
+if (requestedReading && sessionOrder.includes(requestedReading)) setSessionByKey(requestedReading);

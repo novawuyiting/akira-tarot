@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Akira Studio · 网站管理</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="currentColor"/><path d="M20 4Q21 19 34 20Q21 21 20 36Q19 21 6 20Q19 19 20 4" fill="#ffecce"/><circle cx="29" cy="10" r="1.5" fill="#ffecce"/></svg> AKIRA TAROT</a>
+  <span class="muted label">网站管理</span><a class="visit" href="../" target="_blank" rel="noopener">查看官网 ↗</a><button id="exit" hidden>退出</button>
+</header>
+<section id="gate">
+  <div class="art"><img src="../assets/banner-cat-tarot.jpg" alt=""></div>
+  <div class="intro"><small>AKIRA &nbsp; / &nbsp; STUDIO</small><h1>欢迎回来</h1>
+    <p>编辑网站首页、咨询服务和个人介绍。<br>确认发布前，访客看不到你的修改。</p>
+    <button class="primary" id="login" disabled>使用 Google 账号登录</button>
+    <p id="gateNote" role="status">正在连接…</p>
+    <button id="demo" hidden>用示例内容试用</button>
+  </div>
+</section>
+<main hidden>
+  <nav id="tabs" aria-label="编辑模块">
+    <button data-tab="home">首页</button><button data-tab="services">服务与价格</button><button data-tab="about">关于我</button>
+  </nav>
+  <div class="tools">
+    <h1 id="heading"></h1>
+    <div class="seg" id="languages"><button data-lang="zh">中文</button><button data-lang="en">EN</button></div>
+  </div>
+  <div id="notice" role="status"></div>
+  <div class="body">
+    <section id="fields"></section>
+    <aside id="preview">
+      <div class="bar"><b>页面预览</b><div class="seg"><button data-width="390">手机</button><button data-width="1180">电脑</button></div><button id="expand">放大</button></div>
+      <div id="viewbox"><iframe title="当前草稿的页面效果" sandbox="allow-same-origin" tabindex="-1"></iframe></div>
+      <div id="caption"></div>
+    </aside>
+  </div>
+  <footer><div class="foot">
+    <div class="status"><b id="saved"></b><span id="who"></span></div>
+    <button id="more" aria-label="版本与草稿">版本</button>
+    <button id="mobilePreview">预览</button>
+    <button id="save">保存草稿</button>
+    <button class="primary" id="publish">发布</button>
+  </div></footer>
+</main>
+<dialog id="modal"><form method="dialog"><button class="x" aria-label="关闭">×</button></form><h2 id="modalTitle"></h2><div id="detail"></div><div id="actions"></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

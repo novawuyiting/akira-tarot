@@ -1,0 +1,211 @@
+{
+  "home": {
+    "heroEyebrow": {
+      "zh": "占卜 · 咨询 · 疗愈",
+      "en": "Tarot · Consultation · Healing"
+    },
+    "heroCopy": {
+      "zh": "用心为您“牌”忧解惑，趋利避害，走向更好的未来。",
+      "en": "Heart-centered readings to clarify worries, avoid missteps, and move toward a better future."
+    },
+    "heroBook": {
+      "zh": "预约咨询",
+      "en": "Book a Reading"
+    },
+    "heroDraw": {
+      "zh": "抽一张牌",
+      "en": "Draw a Card"
+    },
+    "heroFreeReading": {
+      "zh": "免费抽牌",
+      "en": "Free Reading"
+    },
+    "exploreEyebrow": {
+      "zh": "探索",
+      "en": "Explore"
+    },
+    "exploreTitle": {
+      "zh": "先认识 AKIRA TAROT 背后的 Yoyo。",
+      "en": "Meet Yoyo behind AKIRA TAROT."
+    },
+    "exploreAboutTitle": {
+      "zh": "认识 Yoyo",
+      "en": "Meet Yoyo"
+    },
+    "exploreAboutCopy": {
+      "zh": "神秘而真实，温柔有力量。Yoyo 结合塔罗、瑜伽、美学与情感咨询，带来清醒、温柔、有质感的陪伴。",
+      "en": "Mystical yet real, gentle yet powerful. Yoyo blends tarot, yoga, aesthetics, and emotional consultation into grounded, heart-centered guidance."
+    },
+    "exploreAboutCta": {
+      "zh": "阅读完整介绍",
+      "en": "Read Full Intro"
+    },
+    "servicesTitle": {
+      "zh": "选择适合您的咨询方式。",
+      "en": "Choose the reading style that fits your question."
+    },
+    "freeReadingPromoTitle": {
+      "zh": "先免费抽 1 或 3 张牌，再决定是否预约 Yoyo。",
+      "en": "Try a free 1-card or 3-card reading before booking Yoyo."
+    },
+    "serviceType": {
+      "zh": "占卜 咨询 疗愈",
+      "en": "Reading · Consultation · Healing"
+    }
+  },
+  "about": {
+    "heroEyebrow": {
+      "zh": "认识 Yoyo",
+      "en": "Meet Yoyo"
+    },
+    "heroTitle": {
+      "zh": "Yoyo｜AKIRA TAROT 晶晶塔罗",
+      "en": "Yoyo | AKIRA TAROT"
+    },
+    "heroCopy": {
+      "zh": "神秘而真实，温柔有力量。从占卜到瑜伽，从时尚到自由，她是结合灵性、美学、身心平衡生活方式的引导者。",
+      "en": "Mystical yet real, gentle yet powerful. From tarot to yoga, from fashion to freedom, Yoyo blends spirituality, aesthetics, and a balanced lifestyle."
+    },
+    "profileCaption": {
+      "zh": "灵性 · 美学 · 身心平衡",
+      "en": "Spirituality · Aesthetics · Body-mind balance"
+    },
+    "storyTitle": {
+      "zh": "神秘而真实，温柔有力量。",
+      "en": "Mystical yet real, gentle yet powerful."
+    },
+    "storyCopy": {
+      "zh": "从事奢侈品买手和销售十余年，同时拥有占卜、瑜伽、自媒体多重技能，有生意头脑。对世界充满好奇，热爱音乐和艺术。",
+      "en": "Yoyo has spent over a decade in luxury buying and sales, while also developing multiple skills across tarot, yoga, social media, and emotional consultation. She has business instinct, curiosity for the world, and a deep love for music and art."
+    },
+    "highlightsTitle": {
+      "zh": "她的能量关键词。",
+      "en": "Her energy in a few words."
+    },
+    "highlightOneTitle": {
+      "zh": "温柔共情",
+      "en": "Warm empathy"
+    },
+    "highlightOneCopy": {
+      "zh": "善于倾听与理解，让人感到被看见、被接住。",
+      "en": "She listens deeply and helps people feel seen, understood, and emotionally held."
+    },
+    "highlightTwoTitle": {
+      "zh": "清醒专业",
+      "en": "Clear professionalism"
+    },
+    "highlightTwoCopy": {
+      "zh": "十余年奢侈品行业经验，兼具审美、商业判断与关系洞察。",
+      "en": "Over a decade in luxury, with refined taste, business sense, and relationship insight."
+    },
+    "highlightThreeTitle": {
+      "zh": "身心平衡",
+      "en": "Body-mind balance"
+    },
+    "highlightThreeCopy": {
+      "zh": "长期练习瑜伽，热爱音乐、艺术、香氛与有质感的日常。",
+      "en": "Long-term yoga practice, plus a love for music, art, fragrance, and textured daily living."
+    },
+    "backgroundTitle": {
+      "zh": "在理性与感性之间，保持平衡。",
+      "en": "Balanced between reason and feeling."
+    },
+    "bioOne": {
+      "zh": "来自四川的 Yoyo，带着天然的温柔与灵气。她在美国以全奖完成传播学研究生学习，也曾系统学习时尚并取得香水鉴定证书。",
+      "en": "Originally from Sichuan, Yoyo carries a natural softness and sensitivity. She completed a graduate degree in Communication in the U.S. on a full scholarship, studied fashion, and earned a fragrance evaluation certificate."
+    },
+    "bioTwo": {
+      "zh": "她擅长理解关系、洞察人性，也懂得把生活过成有层次、有仪式感、有温度的样子。",
+      "en": "She understands relationships and human nature, while also knowing how to make daily life layered, ritualized, and warm."
+    },
+    "bioThree": {
+      "zh": "她的温柔不是依附，而是一种成熟之后的选择与力量。",
+      "en": "Her gentleness is not dependency. It is a mature choice and a form of strength."
+    },
+    "ctaTitle": {
+      "zh": "如果你正在经历一个反复想不通的问题，可以从一次咨询开始。",
+      "en": "If a question keeps circling in your mind, begin with one clear reading."
+    }
+  },
+  "services": [
+    {
+      "id": "reading20",
+      "minutes": 20,
+      "cny": 298,
+      "usd": 45,
+      "live": true,
+      "copy": {
+        "home": {
+          "zh": "适合单一问题\n快速梳理现状\n给出行动建议",
+          "en": "Best for one focused question\nQuickly clarify the current situation\nReceive practical next steps"
+        },
+        "career": {
+          "zh": "适合一个明确工作问题\n快速判断现状与机会\n得到下一步行动建议",
+          "en": "Best for one clear work question\nQuickly assess the current situation\nReceive next-step action guidance"
+        },
+        "love": {
+          "zh": "适合一个明确问题\n快速看清现状\n得到下一步建议",
+          "en": "Best for one clear question\nQuickly clarify the current situation\nReceive next-step guidance"
+        },
+        "yesno": {
+          "zh": "适合 1-2 个明确问题\n快速判断方向\n给出下一步提示",
+          "en": "For 1-2 clear questions\nQuick direction check\nNext-step guidance"
+        }
+      }
+    },
+    {
+      "id": "reading30",
+      "minutes": 30,
+      "cny": 480,
+      "usd": 68,
+      "live": true,
+      "copy": {
+        "home": {
+          "zh": "适合感情、事业、选择\n深入分析关系与趋势\n趋利避害，明确下一步",
+          "en": "Love, career, choices, or timing\nDeeper relationship and trend reading\nAvoid pitfalls and choose your next move"
+        },
+        "career": {
+          "zh": "适合跳槽、面试、选择\n梳理机会、阻力与趋势\n明确沟通与行动重点",
+          "en": "Job change, interviews, or choices\nClarify opportunities, obstacles, and trends\nIdentify communication and action priorities"
+        },
+        "love": {
+          "zh": "适合暧昧、复合、选择\n分析双方状态与趋势\n更完整地梳理关系动力",
+          "en": "Dating, reconciliation, or choices\nRead both sides and the trend\nUnderstand the relationship dynamic more fully"
+        },
+        "yesno": {
+          "zh": "适合多个相关问题\n看清原因、阻碍与趋势\n整理行动优先级",
+          "en": "For related questions\nExplore reasons, blocks, and trends\nClarify action priorities"
+        }
+      }
+    },
+    {
+      "id": "reading60",
+      "minutes": 60,
+      "cny": 888,
+      "usd": 138,
+      "live": true,
+      "copy": {
+        "home": {
+          "zh": "适合复杂问题\n完整牌阵与深度解读\n疗愈视角陪伴整合",
+          "en": "Best for complex questions\nFull spread and deeper interpretation\nHealing-focused integration support"
+        },
+        "career": {
+          "zh": "适合长期职业规划\n深入看事业周期与资源\n整理策略、节奏与风险点",
+          "en": "Best for long-term career planning\nRead career cycles and resources more deeply\nMap strategy, pacing, and risks"
+        },
+        "love": {
+          "zh": "适合复杂关系或长期课题\n深度牌阵与疗愈视角\n整理沟通与行动策略",
+          "en": "Complex relationships or long-term patterns\nDeeper spread with a healing lens\nClarify communication and action strategy"
+        },
+        "yesno": {
+          "zh": "适合复杂关系或长期选择\n完整牌阵与背景梳理\n形成更细的行动策略",
+          "en": "For complex relationships or big choices\nFull spread and context review\nMore detailed action strategy"
+        }
+      }
+    }
+  ],
+  "images": {
+    "banner": "",
+    "portrait": ""
+  }
+}
